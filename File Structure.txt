@@ -1,0 +1,14 @@
+Online-Quiz-Management/
+├── app.py
+├── requirements.txt
+├── README.md
+├── static/
+│   └── style.css
+└── templates/
+    ├── base.html
+    ├── index.html
+    ├── register.html
+    ├── login.html
+    ├── quiz.html
+    ├── result.html
+    └── admin.html
